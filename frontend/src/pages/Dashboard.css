@@ -1,0 +1,20 @@
+.dashboard {
+  width: 500px;
+  margin: 50px auto;
+  padding: 25px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.section {
+  margin-top: 20px;
+}
+
+.logout {
+  background: #e53e3e;
+}
+
+.logout:hover {
+  background: #c53030;
+}
